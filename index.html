@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martín Garrido — Portafolio</title>
+<meta name="description" content="Estudiante de tercer año de Ingeniería en Informática (UBO). Proyectos de datos, machine learning, seguridad de aplicaciones y contratos inteligentes. Disponible para práctica profesional.">
+<meta name="theme-color" content="#0b0d0c">
+<meta property="og:title" content="Martín Garrido — Portafolio">
+<meta property="og:description" content="Datos, machine learning y seguridad. Proyectos de Ingeniería en Informática (UBO).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guffy0921.github.io/">
+<meta property="og:image" content="https://guffy0921.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='22' text-anchor='middle' fill='%23c6f24e'%3EMG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Inicio">
+    <span class="brand-mark">MG</span>
+    <span class="brand-name">Martín Garrido</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#stack">Stack</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a class="nav-cta" href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="inicio">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Disponible para práctica · diciembre 2026</p>
+        <h1>
+          Datos,<br>
+          software y<br>
+          <em>seguridad.</em>
+        </h1>
+        <p class="lead">
+          Soy Martín, estudiante de tercer año de <strong>Ingeniería en Informática</strong>
+          en la Universidad Bernardo O'Higgins. Construyo pipelines de datos,
+          automatizo procesos y reviso código con ojos de seguridad.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="cv.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Ficha rápida">
+        <div class="panel-head">
+          <span class="mono">ficha.txt</span>
+          <span class="mono muted">2026</span>
+        </div>
+        <dl>
+          <div><dt>Carrera</dt><dd>Ing. en Informática</dd></div>
+          <div><dt>Universidad</dt><dd>UBO</dd></div>
+          <div><dt>Año</dt><dd>Tercero</dd></div>
+          <div><dt>Foco</dt><dd>Datos · ML · AppSec</dd></div>
+          <div><dt>Jornada</dt><dd>Completa</dd></div>
+          <div><dt>Ubicación</dt><dd>Lo Espejo, RM</dd></div>
+        </dl>
+        <p class="panel-foot mono">380 h de práctica · 70% antes de marzo</p>
+      </aside>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>Git</span>
+        <span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>Git</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="summary" aria-labelledby="resumen-title">
+    <p class="section-label mono">01 — Resumen</p>
+    <h2 id="resumen-title">Menos promesas,<br>más artefactos.</h2>
+    <div class="summary-grid">
+      <article class="stat">
+        <p class="stat-num">207</p>
+        <p class="stat-cap">episodios clínicos usados para entrenar y validar el modelo de triaje</p>
+      </article>
+      <article class="stat">
+        <p class="stat-num">09</p>
+        <p class="stat-cap">riesgos OWASP documentados con su versión vulnerable y su mitigación</p>
+      </article>
+      <article class="stat">
+        <p class="stat-num">08</p>
+        <p class="stat-cap">pruebas unitarias sobre el módulo de gobernanza en Solidity</p>
+      </article>
+      <article class="stat">
+        <p class="stat-num">04</p>
+        <p class="stat-cap">repositorios públicos, cada uno con su README y sus límites explicados</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="projects" id="proyectos" aria-labelledby="proyectos-title">
+    <div class="section-head">
+      <p class="section-label mono">02 — Proyectos</p>
+      <h2 id="proyectos-title">Cuatro formas<br>de resolver un problema.</h2>
+    </div>
+
+    <article class="project">
+      <div class="project-body">
+        <p class="project-num mono">01 · Machine learning</p>
+        <h3>Triaje ESI, clasificado con datos reales.</h3>
+        <p>
+          Un pipeline reproducible que toma episodios de urgencia, limpia y
+          construye variables, y compara cuatro modelos. La validación es
+          agrupada por paciente: el mismo paciente nunca aparece en train y test,
+          así que las métricas no se inflan solas.
+        </p>
+        <ul class="facts">
+          <li><span>Modelo elegido</span><strong>RandomForest</strong></li>
+          <li><span>F1 macro</span><strong>0,50</strong></li>
+          <li><span>Recall ESI-2</span><strong>0,80</strong></li>
+        </ul>
+        <p class="note">
+          El hallazgo interesante fue el subtriaje crítico: el modelo depende de
+          los signos vitales y el texto clínico en español aporta poca señal.
+          Está documentado, no escondido.
+        </p>
+        <a class="link-arrow" href="https://github.com/GuFfy0921/triaje-esi-ml" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-visual visual-ml" aria-hidden="true">
+        <div class="viz-head mono">matriz de confusión · validación</div>
+        <div class="matrix">
+          <span class="cell hi">128</span><span class="cell">11</span><span class="cell">4</span>
+          <span class="cell">18</span><span class="cell hi">42</span><span class="cell">9</span>
+          <span class="cell">6</span><span class="cell">8</span><span class="cell hi">21</span>
+        </div>
+        <div class="viz-foot mono">ESI-1 · ESI-2 · ESI-3</div>
+      </div>
+    </article>
+
+    <article class="project reverse">
+      <div class="project-body">
+        <p class="project-num mono">02 · Seguridad</p>
+        <h3>Nueve riesgos, dos versiones del mismo código.</h3>
+        <p>
+          Sobre una API bancaria ficticia, documenté nueve riesgos mapeados a
+          OWASP Top 10 y CWE. Cada uno tiene el código vulnerable, el código
+          corregido y el control que evita que vuelva a aparecer en la siguiente
+          fase del SDLC.
+        </p>
+        <ul class="facts">
+          <li><span>Riesgos</span><strong>9</strong></li>
+          <li><span>Fases cubiertas</span><strong>Diseño → despliegue</strong></li>
+          <li><span>Herramientas</span><strong>Semgrep · Gitleaks · ZAP</strong></li>
+        </ul>
+        <p class="note">
+          La idea no era coleccionar vulnerabilidades, sino mostrar el ciclo
+          completo: detectar, corregir y dejar una barrera automatizada.
+        </p>
+        <a class="link-arrow" href="https://github.com/GuFfy0921/owasp-secure-pipeline" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-visual visual-sec" aria-hidden="true">
+        <div class="viz-head mono">diff · auth.js</div>
+        <pre class="code"><span class="del">- const q = "SELECT * FROM users</span>
+<span class="del">-   WHERE id = " + req.params.id;</span>
+<span class="add">+ const q = "SELECT * FROM users</span>
+<span class="add">+   WHERE id = ?";</span>
+<span class="add">+ await db.query(q, [req.params.id]);</span>
+<em>// CWE-89 · consultas parametrizadas</em></pre>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-body">
+        <p class="project-num mono">03 · Blockchain</p>
+        <h3>Un título no se emite solo.</h3>
+        <p>
+          Módulo de gobernanza en Solidity para la emisión de títulos: se
+          necesitan dos de tres firmas para autorizar a un emisor. Las
+          propuestas se confirman, se pueden revocar y se ejecutan al alcanzar
+          el umbral.
+        </p>
+        <ul class="facts">
+          <li><span>Estándar</span><strong>Solidity 0.8.20</strong></li>
+          <li><span>Esquema</span><strong>Multifirma 2 de 3</strong></li>
+          <li><span>Pruebas</span><strong>8 unitarias</strong></li>
+        </ul>
+        <p class="note">
+          También guarda historial por facultad y permite consultar si un emisor
+          estaba autorizado en una fecha pasada. Checks-effects-interactions y
+          errores personalizados.
+        </p>
+        <a class="link-arrow" href="https://github.com/GuFfy0921/sello-libertador" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-visual visual-chain" aria-hidden="true">
+        <div class="viz-head mono">propuesta #12 · 2/3</div>
+        <div class="signers">
+          <div class="signer ok"><span>Firma 01</span><b>✓</b></div>
+          <div class="signer ok"><span>Firma 02</span><b>✓</b></div>
+          <div class="signer wait"><span>Firma 03</span><b>·</b></div>
+        </div>
+        <div class="bar"><i style="width:66%"></i></div>
+        <div class="viz-foot mono">umbral alcanzado · ejecutada</div>
+      </div>
+    </article>
+
+    <article class="project reverse">
+      <div class="project-body">
+        <p class="project-num mono">04 · Visión computacional</p>
+        <h3>Detectar si alguien lleva mascarilla.</h3>
+        <p>
+          Entrenamiento de un detector YOLO26 para reconocer uso de mascarilla
+          en imágenes, dentro de un proyecto universitario de machine learning
+          aplicado a un caso de triaje.
+        </p>
+        <ul class="facts">
+          <li><span>Modelo</span><strong>YOLO26</strong></li>
+          <li><span>Tarea</span><strong>Detección de objetos</strong></li>
+          <li><span>Dataset</span><strong>Anotado para 2 clases</strong></li>
+        </ul>
+        <p class="note">
+          El repositorio incluye el notebook de entrenamiento, la configuración
+          del dataset y ejemplos de inferencia.
+        </p>
+        <a class="link-arrow" href="https://github.com/GuFfy0921/mask_yolo_detection" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-visual visual-vision" aria-hidden="true">
+        <div class="viz-head mono">inferencia · 02 objetos</div>
+        <div class="frame">
+          <div class="bbox b1"><span>persona 0.94</span></div>
+          <div class="bbox b2"><span>mascarilla 0.91</span></div>
+        </div>
+        <div class="viz-foot mono">640×640 · conf 0.25</div>
+      </div>
+    </article>
+  </section>
+
+  <section class="stack" id="stack" aria-labelledby="stack-title">
+    <div class="section-head">
+      <p class="section-label mono">03 — Stack</p>
+      <h2 id="stack-title">Lo que uso<br>y para qué.</h2>
+    </div>
+    <div class="stack-grid">
+      <article>
+        <h3 class="mono">Lenguajes</h3>
+        <p>Python, Java, JavaScript, C++, Solidity y SQL.</p>
+      </article>
+      <article>
+        <h3 class="mono">Datos y ML</h3>
+        <p>pandas, scikit-learn, validación cruzada, prevención de fuga de datos y TF-IDF.</p>
+      </article>
+      <article>
+        <h3 class="mono">Bases de datos</h3>
+        <p>MySQL, SQL Server y SQLite: modelado, JOIN, subconsultas y filtros.</p>
+      </article>
+      <article>
+        <h3 class="mono">Seguridad</h3>
+        <p>OWASP Top 10, CWE, Semgrep, Gitleaks y OWASP ZAP.</p>
+      </article>
+      <article>
+        <h3 class="mono">Herramientas</h3>
+        <p>Git, GitHub, Linux, WordPress, XAMPP, Android Studio y Remix.</p>
+      </article>
+      <article>
+        <h3 class="mono">Método</h3>
+        <p>Scrum y Kanban. Documentación antes de que alguien la pida.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="path" id="trayectoria" aria-labelledby="path-title">
+    <div class="section-head">
+      <p class="section-label mono">04 — Trayectoria</p>
+      <h2 id="path-title">Dónde aprendí<br>lo que sé.</h2>
+    </div>
+
+    <div class="timeline">
+      <article class="tl-item">
+        <p class="tl-date mono">2024 — hoy</p>
+        <div>
+          <h3>Ingeniería en Informática</h3>
+          <p class="tl-org">Universidad Bernardo O'Higgins · tercer año</p>
+          <p>Formación en programación, bases de datos, redes y proyectos de software. Los proyectos de este portafolio nacieron acá, varios fuera del horario de clases.</p>
+        </div>
+      </article>
+
+      <article class="tl-item">
+        <p class="tl-date mono">Ene — Feb 2026</p>
+        <div>
+          <h3>Administrativo de Urgencias</h3>
+          <p class="tl-org">Hospital San Juan de Dios</p>
+          <p>Atención al público en un entorno crítico y de alta demanda, con turnos rotativos día y noche. Registro y coordinación de información bajo protocolos de confidencialidad.</p>
+        </div>
+      </article>
+
+      <article class="tl-item">
+        <p class="tl-date mono">2026</p>
+        <div>
+          <h3>Sitio corporativo Kinefamily</h3>
+          <p class="tl-org">Proyecto académico · WordPress</p>
+          <p>Implementación y despliegue de un sitio responsive: CMS, entorno de staging, DNS en NIC Chile y dominio .cl.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="contact-title">
+    <div class="contact-inner">
+      <p class="section-label mono">05 — Contacto</p>
+      <h2 id="contact-title">¿Buscas a alguien<br>para tu equipo?</h2>
+      <p class="lead">
+        Estoy disponible para práctica profesional a jornada completa desde
+        diciembre de 2026. Necesito completar 380 horas, con al menos el 70%
+        antes de marzo; el resto puedo ajustarlo en part-time o remoto.
+      </p>
+      <div class="contact-actions">
+        <a class="btn btn-solid" href="mailto:m.garrido0921@gmail.com">Escríbeme</a>
+        <a class="btn btn-ghost" href="cv.pdf" download>Descargar CV</a>
+      </div>
+      <ul class="contact-list">
+        <li><span class="mono">Email</span><a href="mailto:m.garrido0921@gmail.com">m.garrido0921@gmail.com</a></li>
+        <li><span class="mono">Teléfono</span><a href="tel:+56954348039">+56 9 5434 8039</a></li>
+        <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/martin-garrido-inapaimilla" target="_blank" rel="noopener">/in/martin-garrido-inapaimilla</a></li>
+        <li><span class="mono">GitHub</span><a href="https://github.com/GuFfy0921" target="_blank" rel="noopener">/GuFfy0921</a></li>
+      </ul>
+    </div>
+    <footer class="foot">
+      <p>© 2026 Martín Garrido · Santiago, Chile</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
