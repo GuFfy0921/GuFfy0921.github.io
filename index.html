@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Martín Garrido — Portafolio</title>
-<meta name="description" content="Estudiante de tercer año de Ingeniería en Informática (UBO). Proyectos de datos, machine learning, seguridad de aplicaciones y contratos inteligentes. Disponible para práctica profesional.">
+<meta name="description" content="Estudiante de tercer año de Ingeniería en Informática (UBO). Proyectos de datos, machine learning, seguridad de aplicaciones, contratos inteligentes y software de gestión. Disponible para práctica profesional.">
 <meta name="theme-color" content="#0b0d0c">
 <meta property="og:title" content="Martín Garrido — Portafolio">
 <meta property="og:description" content="Datos, machine learning y seguridad. Proyectos de Ingeniería en Informática (UBO).">
@@ -74,8 +74,8 @@
 
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>Git</span>
-        <span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>Git</span>
+        <span>Python</span><span>Java</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>MySQL</span><span>Git</span>
+        <span>Python</span><span>Java</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>OWASP</span><span>Solidity</span><span>YOLO</span><span>MySQL</span><span>Git</span>
       </div>
     </div>
   </section>
@@ -97,8 +97,8 @@
         <p class="stat-cap">pruebas unitarias sobre el módulo de gobernanza en Solidity</p>
       </article>
       <article class="stat">
-        <p class="stat-num">04</p>
-        <p class="stat-cap">repositorios públicos, cada uno con su README y sus límites explicados</p>
+        <p class="stat-num">05</p>
+        <p class="stat-cap">proyectos documentados, entre propios y colaborativos, cada uno con su README</p>
       </article>
     </div>
   </section>
@@ -106,7 +106,7 @@
   <section class="projects" id="proyectos" aria-labelledby="proyectos-title">
     <div class="section-head">
       <p class="section-label mono">02 — Proyectos</p>
-      <h2 id="proyectos-title">Cuatro formas<br>de resolver un problema.</h2>
+      <h2 id="proyectos-title">Cinco formas<br>de resolver un problema.</h2>
     </div>
 
     <article class="project">
@@ -235,6 +235,42 @@
           <div class="bbox b2"><span>mascarilla 0.91</span></div>
         </div>
         <div class="viz-foot mono">640×640 · conf 0.25</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-body">
+        <p class="project-num mono">05 · Software de gestión</p>
+        <h3>Un ERP de escritorio que no pierde solicitudes.</h3>
+        <p>
+          Proyecto universitario en Java Swing para gestionar solicitudes técnicas
+          y proyectos eléctricos: alta de clientes, asignación de técnicos, cambios
+          de estado e historial persistido en MySQL. Lo preparé para portafolio
+          corrigiendo la persistencia: una sola transacción por operación,
+          contraseñas con PBKDF2 y las consultas pesadas fuera del hilo de la
+          interfaz.
+        </p>
+        <ul class="facts">
+          <li><span>Stack</span><strong>Java 17 · Swing</strong></li>
+          <li><span>Persistencia</span><strong>JDBC · MySQL</strong></li>
+          <li><span>Pruebas</span><strong>11 JUnit</strong></li>
+        </ul>
+        <p class="note">
+          Conserva la arquitectura original (Swing + DAO + Ant) y documenta cada
+          corrección frente a la versión inicial. Proyecto en equipo de cuatro;
+          el repositorio está publicado en el perfil de un compañero.
+        </p>
+        <a class="link-arrow" href="https://github.com/DrrFunky/ERP-TecElec" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-visual visual-erp" aria-hidden="true">
+        <div class="viz-head mono">solicitud #1042 · flujo</div>
+        <div class="signers">
+          <div class="signer ok"><span>registrada</span><b>✓</b></div>
+          <div class="signer ok"><span>técnico asignado</span><b>✓</b></div>
+          <div class="signer wait"><span>en ejecución</span><b>·</b></div>
+        </div>
+        <div class="bar"><i style="width:66%"></i></div>
+        <div class="viz-foot mono">transacción única · historial en BD</div>
       </div>
     </article>
   </section>
