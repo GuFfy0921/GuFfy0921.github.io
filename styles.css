@@ -125,6 +125,12 @@ a{color:inherit}
   font-style:normal;
   color:var(--lime);
 }
+.hero-role{
+  margin:0 0 22px;
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);
+}
+.hero-role em{font-style:normal;color:var(--lime)}
 .lead{
   max-width:56ch;
   color:#c3ccc5;
