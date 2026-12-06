@@ -392,8 +392,7 @@ h2{
 
 .design{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
 .design-card{
-  display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
-  gap:clamp(24px,4vw,48px);align-items:start;
+  display:block;
   padding:clamp(26px,4vw,44px);
   border:1px solid var(--line);border-radius:16px;
   background:linear-gradient(160deg,#111512,#0c0f0d);
@@ -404,13 +403,17 @@ h2{
 }
 .design-body p{margin:0 0 16px;color:#c3ccc5}
 .proto-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:4px}
+.proto-grid{
+  display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);
+  gap:16px;margin-top:18px;
+}
 .proto-frame{
   border:1px solid var(--line);border-radius:14px;overflow:hidden;
-  background:#0a0c0b;min-height:560px;
+  background:#0a0c0b;
 }
-.proto-frame iframe{display:block;width:100%;height:560px;border:0}
+.proto-label{color:var(--muted);font-size:.66rem;margin:10px 12px 8px}
+.proto-frame iframe{display:block;width:100%;height:520px;border:0;background:#0a0c0b}
 @media(max-width:860px){
-  .design-card{grid-template-columns:1fr}
-  .proto-frame{min-height:480px}
-  .proto-frame iframe{height:480px}
+  .proto-grid{grid-template-columns:1fr}
+  .proto-frame iframe{height:460px}
 }
